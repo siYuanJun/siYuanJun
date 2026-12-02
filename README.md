@@ -35,9 +35,10 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 
 | 项目 | 说明 |
 |---|---|
-| [Showcase](https://siyuanjun.github.io/showcase/) | 工程作品集索引：能力档案 ×4 + 可视化工程 ×5 |
+| [Showcase](https://siyuanjun.github.io/showcase/) | 工程作品集索引：能力档案 ×4 + 可视化工程 ×5 + 体系工程 ×1 |
 | [CortexLab](https://github.com/siYuanJun/cortexlab) | 数字员工大脑架构：3D 人体隐喻与 SDK 解剖 |
 | [Ontology-Brain Visual](https://siyuanjun.github.io/ontology-brain-visual/) | 本体工程师团队的 Dashboard、KPI 与时间轴 |
+| [Software Factory](https://siyuanjun.github.io/showcase/software-factory/index.html) | 软件研发工厂：8 工位 × 30 台机器的整厂闭环，点任意机器可拆解看内部 |
 
 **产品应用**
 
@@ -47,6 +48,14 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 | [Pressure Test Platform](https://github.com/siYuanJun/pressure-test-platform) | 网站压测：申请、审核、执行与报告生成 |
 
 其中 Harness Team System 与 Open Skills Collection 暂未公开，入口保留在此。
+
+### 软件研发工厂 · Production-Grade Delivery
+
+![软件研发工厂：8 个工位、30 台机器与 6 台公共设施的全厂总览](assets/software-factory-banner.png)
+
+一句想法进厂，穿过 8 个工位、30 台机器，最后变成可验收的交付物。八个工位按接单、设计与契约、计划与派工、建造、质检、装配与部署、验收、出厂排布，每台机器标出吃什么、吐什么；点开任意一台可拆解看内部，透视能穿过外壳看到传动链。整页单文件，断网可跑。
+
+在线：[订单旅程](https://siyuanjun.github.io/showcase/software-factory/index.html) · [全厂总览](https://siyuanjun.github.io/showcase/software-factory/overview.html)
 
 ### Harness Team System
 
