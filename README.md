@@ -63,9 +63,9 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 
 ### Harness Team System
 
-![Harness Team System：8 个工位的 3D 团队公司](assets/harness-team-3d.jpg)
+![Harness Team System：七支团队、22 个角色的 3D 团队公司](assets/harness-team-3d.jpg)
 
-方法论 9 步 → 三件元工具 → 七支团队，组成一家能把一句话做成交付的公司。3D 页按工位拆成接单、画像、组队、派工、执行、评审、交付、蒸馏，点机器看职责与吃吐；另有长页版可逐层阅读。
+方法论 9 步 → 三件元工具 → 七支团队共 22 个角色：本体 7、内容工厂 5、PRD 起草 3、PRD 评审 4、运维 1、数据库 1、审计 1。3D 页把公司拆成八个工位，机器上直接标人数，点开看这个团队带谁、吃什么、吐什么；另有长页版可逐层阅读。
 
 在线：[3D 运转](https://siyuanjun.github.io/showcase/harness-team-3d/index.html) · [长页版](https://siyuanjun.github.io/showcase/harness-team-visual/index.html)
 
