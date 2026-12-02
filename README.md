@@ -47,11 +47,15 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 | [Interview Tiger](https://github.com/siYuanJun/interview-tiger) | 浏览器内的 AI 面试辅助：实时转写并给出回答建议 |
 | [Pressure Test Platform](https://github.com/siYuanJun/pressure-test-platform) | 网站压测：申请、审核、执行与报告生成 |
 
+作品集首页本身也是一座 3D 展台，10 项工程按业务、可视化、体系三区陈列：
+
+![工程作品 3D 展台：10 项工程按三区陈列](assets/showcase-pavilion.jpg)
+
 其中 Harness Team System 与 Open Skills Collection 暂未公开，入口保留在此。
 
 ### 软件研发工厂 · Production-Grade Delivery
 
-![软件研发工厂：8 个工位、30 台机器与 6 台公共设施的全厂总览](assets/software-factory-banner.png)
+![软件研发工厂 · 订单旅程：8 个工位、30 台机器，一张需求单从左侧进厂](assets/software-factory-banner.jpg)
 
 一句想法进厂，穿过 8 个工位、30 台机器，最后变成可验收的交付物。八个工位按接单、设计与契约、计划与派工、建造、质检、装配与部署、验收、出厂排布，每台机器标出吃什么、吐什么；点开任意一台可拆解看内部，透视能穿过外壳看到传动链。整页单文件，断网可跑。
 
@@ -59,9 +63,11 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 
 ### Harness Team System
 
-![Harness Team System 三层体系：方法论、工具层、团队层](assets/harness-team-system-banner.png)
+![Harness Team System：8 个工位的 3D 团队公司](assets/harness-team-3d.jpg)
 
-方法论 9 步 → 三件元工具（搭建器、派单器、蒸馏器）→ 六支垂直团队。仓库内附可交互的分层拆解图，可逐状态查看一层层装配的过程。
+方法论 9 步 → 三件元工具 → 七支团队，组成一家能把一句话做成交付的公司。3D 页按工位拆成接单、画像、组队、派工、执行、评审、交付、蒸馏，点机器看职责与吃吐；另有长页版可逐层阅读。
+
+在线：[3D 运转](https://siyuanjun.github.io/showcase/harness-team-3d/index.html) · [长页版](https://siyuanjun.github.io/showcase/harness-team-visual/index.html)
 
 ## 技术栈
 
