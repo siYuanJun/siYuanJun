@@ -2,6 +2,8 @@
 
 AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从单次对话助手推进为可编排、可治理、可复用的工程化生产力。
 
+个人站点 · 3D 能力网舞台：**[siyuanjun.github.io/profile](https://siyuanjun.github.io/profile/)** —— 三个方向、六个项目，点节点进详情。
+
 ---
 
 ## 核心方向
@@ -35,6 +37,7 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 
 | 项目 | 说明 |
 |---|---|
+| [个人站点 · 3D 能力网](https://siyuanjun.github.io/profile/) | 三个方向 × 六个项目的可交互 3D 舞台：点节点看角色与状态，流程可回放 |
 | [Showcase](https://siyuanjun.github.io/showcase/) | 工程作品集索引：能力档案 ×4 + 可视化工程 ×5 + 体系工程 ×1 |
 | [CortexLab](https://github.com/siYuanJun/cortexlab) | 数字员工大脑架构：3D 人体隐喻与 SDK 解剖 |
 | [Ontology-Brain Visual](https://siyuanjun.github.io/ontology-brain-visual/) | 本体工程师团队的 Dashboard、KPI 与时间轴 |
@@ -52,6 +55,16 @@ AI Agent 工程实践者，专注 Skill 工程与 Harness 编排——把 AI 从
 ![工程作品 3D 展台：10 项工程按三区陈列](assets/showcase-pavilion.jpg)
 
 其中 Harness Team System 与 Open Skills Collection 暂未公开，入口保留在此。
+
+### 个人站点 · 3D 能力网舞台
+
+![个人站点开场：可旋转的 3D 主体与三个方向](assets/profile-3d-hero.jpg)
+
+![能力网全景：六个项目挂在三条能力轨上，再合流成工程化生产力](assets/profile-3d-stage.jpg)
+
+三个方向（Skill 工程 / Harness 编排 / 应用落地）+ 六个项目挂在一张有向依赖网上，再汇流成「工程化生产力」。点任一节点弹出项目卡，写明一句话、我的角色、当前状态与边界；播放流程时 10 个光点逐步落在真实节点上，可暂停、继续、播完重播。支持拖拽旋转、滚轮缩放、双击复位与拆解/合拢，中文全部是 DOM 标签，整页单文件、断网可跑。
+
+在线：[siyuanjun.github.io/profile](https://siyuanjun.github.io/profile/)
 
 ### 软件研发工厂 · Production-Grade Delivery
 
