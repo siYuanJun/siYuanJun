@@ -4,7 +4,7 @@
 
 **全栈 AI 工程师 · AI 应用架构 · FDE 工程师**
 
-把 AI 从单次对话助手，推进为可编排、可治理、可复用的工程化生产力。
+推进为可编排、可治理、可复用的工程化生产力。
 
 [AI 解决方案库](https://siyuanlab.vercel.app) · [个人站点](https://siyuanjun.github.io/profile/) · [GitHub](https://github.com/siYuanJun)
 
