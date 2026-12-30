@@ -6,7 +6,7 @@
 
 把 AI 从单次对话助手，推进为可编排、可治理、可复用的工程化生产力。
 
-[AI 解决方案库](https://ai-solutions-kohl-xi.vercel.app) · [个人站点](https://siyuanjun.github.io/profile/) · [GitHub](https://github.com/siYuanJun)
+[AI 解决方案库](https://siyuanlab.vercel.app) · [个人站点](https://siyuanjun.github.io/profile/) · [GitHub](https://github.com/siYuanJun)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 每天自动收集、AI 整合、人工核验 3 个解决方案，覆盖岗位底座、Agent 工程、自媒体运营、AI 视频与商业。每份方案写清问题、做法、关键参数、坑与验收标准；打开任意一篇，一键「复制给 AI」，粘贴到你的 AI 就能照着落地。
 
-- 站点：[ai-solutions-kohl-xi.vercel.app](https://ai-solutions-kohl-xi.vercel.app)
+- 站点：[siyuanlab.vercel.app](https://siyuanlab.vercel.app)
 - 仓库：[siYuanJun/ai-solutions](https://github.com/siYuanJun/ai-solutions)（MIT 开源，欢迎 Star）
 
 ### 自治运营
@@ -43,7 +43,7 @@
 
 | 项目 | 说明 |
 |---|---|
-| [AI 解决方案库](https://ai-solutions-kohl-xi.vercel.app) | 每天 3 个给 AI 用的解决方案，可搜索、分类、一键复制给 AI |
+| [AI 解决方案库](https://siyuanlab.vercel.app) | 每天 3 个给 AI 用的解决方案，可搜索、分类、一键复制给 AI |
 | [ai-solutions](https://github.com/siYuanJun/ai-solutions) | 解决方案库开源仓库（React 站点 + 方案文档，MIT） |
 | [个人站点 · 3D 能力网](https://siyuanjun.github.io/profile/) | 三个方向 × 六个项目的可交互 3D 舞台 |
 | [Skill Flow Viz](https://siyuanjun.github.io/skill-flow-viz/index.html) | SKILL.md 执行脉络的流程图与时间轴拆解 |
