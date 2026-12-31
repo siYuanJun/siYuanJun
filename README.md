@@ -49,12 +49,9 @@
 | [Skill Flow Viz](https://siyuanjun.github.io/skill-flow-viz/index.html) | SKILL.md 执行脉络的流程图与时间轴拆解 |
 | [每天一问 · Daily Question](https://siyuanjun.github.io/daily-question/) | 每天一个反问 + 三道点选训练 |
 | [Showcase](https://siyuanjun.github.io/showcase/) | 工程作品集索引 |
+| [软件研发工厂 · 3D 产线](https://siyuanjun.github.io/software-factory/) | 8 工位 / 30 台产线机器 / 6 台公共设施的 3D 产线工程 |
 
 ![工程作品 3D 展台](assets/showcase-pavilion.jpg)
-
-## 技术栈
-
-AI Agent · Skill 工程 · Harness 编排 · LLM 应用架构 · RAG · Python · TypeScript · React · FastAPI · Three.js
 
 ---
 
