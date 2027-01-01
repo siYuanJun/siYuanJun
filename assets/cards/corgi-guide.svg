@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="柯基指南">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181d"/><stop offset="1" stop-color="#101014"/></linearGradient></defs>
+<rect x="2" y="2" width="836" height="236" rx="26" fill="url(#g)" stroke="#2c2c33" stroke-width="2"/>
+<rect x="2" y="2" width="10" height="236" rx="5" fill="#F59E0B"/>
+<g transform="translate(40,48) scale(2.25)"><rect x="2" y="2" width="60" height="60" rx="14" fill="#FFF7ED"/><path d="M18 12 L26 24 L14 30 Z M46 12 L38 24 L50 30 Z" fill="#D97706"/><ellipse cx="32" cy="38" rx="17" ry="15" fill="#F59E0B"/><ellipse cx="32" cy="44" rx="9" ry="8" fill="#FFFBEB"/><circle cx="25" cy="36" r="2.6" fill="#451A03"/><circle cx="39" cy="36" r="2.6" fill="#451A03"/><ellipse cx="32" cy="43" rx="3.6" ry="2.6" fill="#451A03"/></g>
+<text x="216" y="76" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="42" font-weight="700" fill="#faf7f0">柯基指南</text>
+<text x="218" y="106" font-family="monospace" font-size="19" letter-spacing="3" fill="#F59E0B">CORGI GUIDE</text>
+<text x="216" y="132" font-size="24" fill="#c9c4bb">柯基饲养小指南</text>
+<text x="216" y="212" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#F59E0B">打开站点 →</text>
+<text x="806" y="212" text-anchor="end" font-family="monospace" font-size="18" fill="#8a8578">siyuanjun.github.io/corgi-guide</text>
+</svg>
