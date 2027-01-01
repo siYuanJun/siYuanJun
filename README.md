@@ -8,7 +8,6 @@
 
 <a href="https://siyuanjun.github.io/video-prompt-studio/selector/" target="_blank" rel="noopener noreferrer"><img src="assets/cards/video-prompt-studio.svg" alt="视频提示词工坊" width="100%" /></a>
 
-<a href="https://siyuanjun.github.io/" target="_blank" rel="noopener noreferrer"><img src="assets/cards/workbench.svg" alt="工作台入口" width="100%" /></a>
 
 <img src="assets/cards/section-viz.svg" alt="工程可视化" width="100%" />
 
