@@ -2,14 +2,14 @@
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181d"/><stop offset="1" stop-color="#101014"/></linearGradient></defs>
 <rect x="2" y="2" width="836" height="236" rx="26" fill="url(#g)" stroke="#2c2c33" stroke-width="2"/>
 <rect x="2" y="2" width="10" height="236" rx="5" fill="#C4623F"/>
-<g transform="translate(40,48) scale(4.5)"><rect x="1" y="1" width="30" height="30" rx="8" fill="#161514"/>
+<g transform="translate(72,72) scale(3)"><rect x="1" y="1" width="30" height="30" rx="8" fill="#161514"/>
   <rect x="8" y="6.5" width="11" height="14" rx="2" stroke="#FFFEFA" stroke-opacity="0.45" stroke-width="1.6"/>
   <rect x="12.5" y="11" width="11" height="14" rx="2" fill="#FFFEFA"/>
   <path d="M15.5 15.5h5M15.5 18.5h5M15.5 21.5h3" stroke="#161514" stroke-width="1.6" stroke-linecap="round"/>
   <path d="M24.5 4.5l.9 2.6 2.6.9-2.6.9-.9 2.6-.9-2.6-2.6-.9 2.6-.9.9-2.6z" fill="#C4623F"/></g>
-<text x="216" y="76" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="42" font-weight="700" fill="#faf7f0">AI 解决方案库</text>
-<text x="218" y="106" font-family="monospace" font-size="19" letter-spacing="3" fill="#C4623F">AI SOLUTIONS</text>
-<text x="216" y="132" font-size="24" fill="#c9c4bb">每天更新的解决方案，复制给你的 AI</text><text x="216" y="166" font-size="24" fill="#c9c4bb">直接照着落地</text>
-<text x="216" y="212" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="22" font-weight="700" fill="#C4623F">打开站点 →</text>
-<text x="806" y="212" text-anchor="end" font-family="monospace" font-size="18" fill="#8a8578">siyuanlab.vercel.app</text>
+<text x="216" y="90" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#faf7f0">AI 解决方案库</text>
+<text x="218" y="116" font-family="monospace" font-size="14" letter-spacing="3" fill="#C4623F">AI SOLUTIONS</text>
+<text x="216" y="144" font-size="17" fill="#c9c4bb">每天更新的解决方案，复制给你的 AI</text><text x="216" y="170" font-size="17" fill="#c9c4bb">直接照着落地</text>
+<text x="216" y="206" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#C4623F">打开站点 →</text>
+<text x="768" y="206" text-anchor="end" font-family="monospace" font-size="13" fill="#8a8578">siyuanlab.vercel.app</text>
 </svg>
