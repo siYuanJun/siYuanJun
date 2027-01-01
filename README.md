@@ -40,7 +40,6 @@
 |---|---|---|---|---|
 | <img src="assets/icons/question.svg" width="22" alt="" /> | **每天一问** | 三分钟练一个别人不会问的问题 | <a href="https://siyuanjun.github.io/daily-question/" target="_blank" rel="noopener noreferrer">打开</a> | <a href="https://github.com/siYuanJun/daily-question" target="_blank" rel="noopener noreferrer">daily-question</a> |
 | <img src="assets/icons/corgi.svg" width="22" alt="" /> | **柯基指南** | 柯基饲养小指南 | <a href="https://siyuanjun.github.io/corgi-guide/" target="_blank" rel="noopener noreferrer">打开</a> | <a href="https://github.com/siYuanJun/corgi-guide" target="_blank" rel="noopener noreferrer">corgi-guide</a> |
-| <img src="assets/icons/hole.svg" width="22" alt="" /> | **树洞 · 3 分钟** | 3 分钟情绪急救箱，说完就走 | <a href="https://hole3minute.vercel.app" target="_blank" rel="noopener noreferrer">打开</a> | — |
 
 ## 正在做的事
 
