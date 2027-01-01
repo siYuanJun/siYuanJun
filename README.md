@@ -16,12 +16,11 @@
 
 ### AI 解决方案库
 
-**方案人可以读，AI 也可以读——复制给你的 AI，照着落地。**
+**把方案复制给 AI，让它照着落地。**
 
 每天自动收集、AI 整合、人工核验 3 个解决方案，覆盖岗位底座、Agent 工程、自媒体运营、AI 视频与商业。每份方案写清问题、做法、关键参数、坑与验收标准；打开任意一篇，一键「复制给 AI」，粘贴到你的 AI 就能照着落地。
 
 - 站点：[siyuanlab.vercel.app](https://siyuanlab.vercel.app)
-- 仓库：[siYuanJun/ai-solutions](https://github.com/siYuanJun/ai-solutions)（MIT 开源，欢迎 Star）
 
 ### 自治运营
 
@@ -44,7 +43,6 @@
 | 项目 | 说明 |
 |---|---|
 | [AI 解决方案库](https://siyuanlab.vercel.app) | 每天 3 个给 AI 用的解决方案，可搜索、分类、一键复制给 AI |
-| [ai-solutions](https://github.com/siYuanJun/ai-solutions) | 解决方案库开源仓库（React 站点 + 方案文档，MIT） |
 | [个人站点 · 3D 能力网](https://siyuanjun.github.io/profile/) | 三个方向 × 六个项目的可交互 3D 舞台 |
 | [Skill Flow Viz](https://siyuanjun.github.io/skill-flow-viz/index.html) | SKILL.md 执行脉络的流程图与时间轴拆解 |
 | [每天一问 · Daily Question](https://siyuanjun.github.io/daily-question/) | 每天一个反问 + 三道点选训练 |
@@ -58,6 +56,6 @@
 ## 联系
 
 - GitHub：[@siYuanJun](https://github.com/siYuanJun)
-- 交流与反馈：欢迎在对应仓库提 Issue
+- 交流与反馈：欢迎通过站点或 GitHub 联系
 
 > 持续建设中：解决方案每天更新，工程方法持续沉淀。
