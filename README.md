@@ -25,6 +25,5 @@
 
 <a href="https://siyuanjun.github.io/daily-question/" target="_blank" rel="noopener noreferrer"><img src="assets/cards/daily-question.svg" alt="每天一问" width="100%" /></a>
 
-<a href="https://siyuanjun.github.io/corgi-guide/" target="_blank" rel="noopener noreferrer"><img src="assets/cards/corgi-guide.svg" alt="柯基指南" width="100%" /></a>
 
 </div>

@@ -42,9 +42,6 @@ SITES = [
     ("daily-question", "每天一问", "DAILY QUESTION",
      "三分钟练一个别人不会问的问题",
      "siyuanjun.github.io/daily-question", "#E63329", "#1a1211", "#3a1712", "question"),
-    ("corgi-guide", "柯基指南", "CORGI GUIDE",
-     "柯基饲养小指南",
-     "siyuanjun.github.io/corgi-guide", "#F59E0B", "#1a150d", "#3d2a08", "corgi"),
 ]
 
 SECTIONS = [
