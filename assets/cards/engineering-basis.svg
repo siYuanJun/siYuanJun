@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="判定车间">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17181d"/><stop offset="1" stop-color="#101014"/></linearGradient></defs>
-<rect x="2" y="2" width="836" height="236" rx="26" fill="url(#g)" stroke="#2c2c33" stroke-width="2"/>
-<rect x="2" y="2" width="10" height="236" rx="5" fill="#FFD166"/>
-<g transform="translate(72,72) scale(1.5)"><rect x="2" y="2" width="60" height="60" rx="14" fill="#0F1B2E"/><path d="M32 13 V44 M18 52 H46" stroke="#E8EFF9" stroke-width="4" stroke-linecap="round"/><path d="M16 22 H48" stroke="#FFD166" stroke-width="4" stroke-linecap="round"/><path d="M16 22 L9 36 H23 Z M48 22 L41 36 H55 Z" fill="none" stroke="#5EEAD4" stroke-width="3.5" stroke-linejoin="round"/></g>
-<text x="216" y="90" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="30" font-weight="700" fill="#faf7f0">判定车间</text>
-<text x="218" y="116" font-family="monospace" font-size="14" letter-spacing="3" fill="#FFD166">ENGINEERING BASIS</text>
-<text x="216" y="144" font-size="17" fill="#c9c4bb">工程判定依据车间</text><text x="216" y="170" font-size="17" fill="#c9c4bb">结论之前先摆判定标准</text>
-<text x="216" y="206" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="16" font-weight="700" fill="#FFD166">打开站点 →</text>
-<text x="768" y="206" text-anchor="end" font-family="monospace" font-size="13" fill="#8a8578">siyuanjun.github.io/engineering-basis</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="判定车间">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14161a"/><stop offset="1" stop-color="#262a31"/></linearGradient></defs>
+<rect width="1200" height="190" fill="url(#g)" rx="18"/>
+<g stroke="#cbd5e1" stroke-width="1" opacity="0.28"><path d="M-190 190 L0 0"/><path d="M-130 190 L60 0"/><path d="M-70 190 L120 0"/><path d="M-10 190 L180 0"/><path d="M50 190 L240 0"/><path d="M110 190 L300 0"/><path d="M170 190 L360 0"/><path d="M230 190 L420 0"/><path d="M290 190 L480 0"/><path d="M350 190 L540 0"/><path d="M410 190 L600 0"/><path d="M470 190 L660 0"/><path d="M530 190 L720 0"/><path d="M590 190 L780 0"/><path d="M650 190 L840 0"/><path d="M710 190 L900 0"/><path d="M770 190 L960 0"/><path d="M830 190 L1020 0"/><path d="M890 190 L1080 0"/><path d="M950 190 L1140 0"/><path d="M1010 190 L1200 0"/><path d="M1070 190 L1260 0"/><path d="M1130 190 L1320 0"/><path d="M1190 190 L1380 0"/></g>
+<circle cx="1046" cy="78" r="40" fill="none" stroke="#cbd5e1" stroke-width="1.6" opacity="0.75"/>
+<circle cx="1046" cy="78" r="27" fill="none" stroke="#cbd5e1" stroke-width="1.4" opacity="0.55"/>
+<g transform="translate(1029,61) scale(1.42)" fill="none" stroke="#cbd5e1" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M6 21h12M12 6l-5 0M12 6l5 0"/><path d="M4 13l3-6 3 6a3.5 3.5 0 0 1-6 0zM14 13l3-6 3 6a3.5 3.5 0 0 1-6 0z"/></g>
+<text x="64" y="72" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="27" font-weight="700" fill="#faf7f2">判定车间</text>
+<text x="66" y="98" font-family="monospace" font-size="11" letter-spacing="3" fill="#cbd5e1">ENGINEERING BASIS</text>
+<text x="64" y="128" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="14" fill="#c9b8a8">工程判定依据车间 · 结论之前先摆判定标准</text>
+<text x="64" y="162" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="12" font-weight="700" fill="#cbd5e1">打开站点 →</text>
+<text x="1136" y="162" text-anchor="end" font-family="monospace" font-size="11" fill="#8a8578">siyuanjun.github.io/engineering-basis</text>
 </svg>
