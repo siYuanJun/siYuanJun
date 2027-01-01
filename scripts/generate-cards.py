@@ -44,11 +44,6 @@ SITES = [
      "siyuanjun.github.io/daily-question", "#E63329", "#1a1211", "#3a1712", "question"),
 ]
 
-SECTIONS = [
-    ("section-main", "主力产品", "MAIN PRODUCTS", "#f97316"),
-    ("section-viz", "工程可视化", "ENGINEERING VISUALS", "#5eead4"),
-    ("section-apps", "小应用", "SMALL APPS", "#F59E0B"),
-]
 
 
 def icon_paths(name):
@@ -87,14 +82,6 @@ def card(site):
 '''
 
 
-def section(sec):
-    name, title, en, theme = sec
-    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="56" '
-            f'viewBox="0 0 1200 56"><rect width="1200" height="56" rx="14" fill="#111827"/>'
-            f'<rect x="40" y="17" width="4" height="22" rx="2" fill="{theme}"/>'
-            f'<text x="58" y="36" font-family="{FONT}" font-size="16" font-weight="700" fill="#f9fafb">{title}</text>'
-            f'<text x="1160" y="35" text-anchor="end" font-family="monospace" font-size="10" letter-spacing="3" fill="#9ca3af">{en}</text></svg>\n')
-
 
 def banner():
     w, h = 1200, 210
@@ -118,10 +105,7 @@ def main():
     for site in SITES:
         with open(os.path.join(CARDS, site[0] + ".svg"), "w") as f:
             f.write(card(site))
-    for sec in SECTIONS:
-        with open(os.path.join(CARDS, sec[0] + ".svg"), "w") as f:
-            f.write(section(sec))
-    print("generated banner +", len(SITES), "cards +", len(SECTIONS), "sections")
+    print("generated banner +", len(SITES), "cards")
 
 
 if __name__ == "__main__":
