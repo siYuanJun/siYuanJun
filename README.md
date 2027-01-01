@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="siYuanJun" width="100%" />
+<a href="https://siyuanjun.github.io/" target="_blank" rel="noopener noreferrer"><img src="assets/banner.svg" alt="siYuanJun 工作台入口" width="100%" /></a>
 
 <img src="assets/cards/section-main.svg" alt="主力产品" width="100%" />
 
